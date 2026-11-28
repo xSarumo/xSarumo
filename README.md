@@ -3,7 +3,8 @@
 <h3 align="left">My tech stack:</h3>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,rust,python,cpp,cs,java,ts,bash,git,docker,postgres,mongodb,linux" />
+    <img src="https://skillicons.dev/icons?i=go,rust,python,java,ts,bash,git,docker,postgres,mongodb,linux" />
+    <img src="https://skillicons.dev/icons?i=codex,cloude" />
   </a>
 </p>
 
